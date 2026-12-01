@@ -12,6 +12,14 @@
 - 本地 HTTP 桥：供脚本或其它程序调用（`/api/status`、`/api/preview`、`/api/print`）
 - 打印状态：电量、开盖、缺纸、过热、正在打印
 
+## 下载
+
+- GitHub Release: https://github.com/bzbk/xiaomi-label-print/releases
+- Gitea Release: http://gitea.gofor.ltd/bzbk007/xiaomi-label-print/releases
+
+产物：`MijiaLabel-x.y.z.AppImage`（Linux x86_64，含 Electron 运行时）、`xiaomi-label-printer-x.y.z-src.zip`（源码）。
+AppImage 直接运行：`chmod +x MijiaLabel-*.AppImage && ./MijiaLabel-*.AppImage`
+
 ## 安装
 
 依赖：
