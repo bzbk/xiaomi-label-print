@@ -1,0 +1,43 @@
+{
+  "name": "xiaomi-label-printer",
+  "version": "0.1.0",
+  "description": "PC 直连小米米家标签打印机（BLE 私有协议）——本地 Electron 客户端",
+  "main": "app/main.cjs",
+  "license": "MIT",
+  "author": "GoFor (bzbk)",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "ltd.gofor.xiaomi-label",
+    "productName": "MijiaLabel",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "app/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "py",
+        "to": "py",
+        "filter": [
+          "**/*.py"
+        ]
+      }
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility",
+      "icon": "app/assets/icon.png"
+    }
+  }
+}
