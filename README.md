@@ -7,6 +7,8 @@
 
 ## 功能
 
+- 字体：思源黑体 / 思源黑体 Heavy / 思源黑体 CN / 思源宋体 / 等线 / 黑体 / 得意黑 / 楷体 / 仿宋 / DejaVu Sans
+
 - Electron 桌面客户端：文字 / 二维码 / 图片 → 实时黑白预览 → 一键打印
 - 命令行：`text` / `qr` / `image` 三种模式，可多份
 - 本地 HTTP 桥：供脚本或其它程序调用（`/api/status`、`/api/preview`、`/api/print`）
