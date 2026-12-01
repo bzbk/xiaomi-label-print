@@ -1,6 +1,6 @@
 {
   "name": "xiaomi-label-printer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "PC 直连小米米家标签打印机（BLE 私有协议）——本地 Electron 客户端",
   "main": "app/main.cjs",
   "license": "MIT",
